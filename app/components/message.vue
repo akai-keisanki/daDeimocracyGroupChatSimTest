@@ -1,3 +1,18 @@
-{
-  
-}
+<script setup>
+  const props = defineProps({
+    message: {
+      type: Object,
+      default: () => []
+    },
+    author: {
+      type: String,
+      default: () => ''
+    }
+  })
+</script>
+<template>
+  <div class=message :class='{pov: props.author == props.message.author}'>
+    <h4>{{props.message.author}}</h4>
+    <p>{{props.message.msg}}</p>
+  </div>
+</template>
