@@ -1,0 +1,75 @@
+* {
+  font-family: sans-serif;
+}
+
+body {
+  height: 95vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: stretch;
+}
+
+main {
+  height: 95vh;
+  width: 500px;
+  bottom: 0;
+  top: 0;
+  display: grid;
+  grid-template-areas: "messagelist" "messagebox";
+  grid-template-rows: auto 50px;
+}
+
+.messagelist {
+  grid-area: messagelist;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.messagebox {
+  grid-area: messagebox;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.messagebox input, .messagebox button, .messagebox select {
+  margin: 5px 10px;
+  padding: 5px;
+  border-radius: 50px;
+}
+
+.message {
+  align-self: flex-start;
+  flex-grow: 0;
+  background-color: #eee;
+  width: fit-content;
+  max-width: 70%;
+  padding: 5px 10px;
+  margin: 10px 20px;
+  border-radius: 10px;
+}
+
+.message.pov {
+  align-self: flex-end;
+  background-color: #edf;
+  margin-left: auto;
+}
+
+.message h5, .message p {
+  margin: 0;
+}
+
+.message h5 {
+  height: 10px;
+  margin-bottom: 10px;
+  color: #84c;
+}
+
+.message.pov h5 {
+  color: #426;
+}
