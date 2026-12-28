@@ -1,3 +1,11 @@
+# daDeimocracyGroupChatSimTest
+
+Da Deimocracy is a fictional band. Go check them: https://dadeimocracy.bandcamp.com/
+
+I wanted to make memes with the band's group chat. And so I coded this by myself in a morning.
+
+If you want to use it, go on. Have fun. You can change a few lines in the code to change their names and the band's.
+
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
