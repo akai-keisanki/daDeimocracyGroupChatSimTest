@@ -1,5 +1,6 @@
 * {
   font-family: sans-serif;
+  border: 0;
 }
 
 body {
@@ -20,11 +21,19 @@ main {
   top: 0;
   display: grid;
   grid-template-areas: "heading" "messagelist" "messagebox";
-  grid-template-rows: 60px auto 50px;
+  grid-template-rows: auto 1fr 50px;
 }
 
 .heading {
+  height: 60px;
   grid-area: heading;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.heading .head {
   display: flex;
   flex-direction: row;
   align-items: stretch;
@@ -88,6 +97,7 @@ main {
   height: 10px;
   margin-bottom: 10px;
   color: #84c;
+  font-weight: 800;
 }
 
 .message.pov h5 {
@@ -109,4 +119,37 @@ main {
 .heading .back {
   font-family: monospace;
   font-size: 1.5em;
+}
+
+.heading.settings {
+  height: auto;
+}
+
+.heading .settings_panel {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.inputgroup {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  margin: 10px;
+}
+
+.inputgroup * {
+  margin: 3px 5px;
+  padding: 2px 5px;
+  font-size: 1em;
+  border-radius: 10px;
+}
+
+.inputgroup label {
+  font-weight: 800;
+}
+
+.inputgroup input, .inputgroup button {
+  background-color: #eee;
 }

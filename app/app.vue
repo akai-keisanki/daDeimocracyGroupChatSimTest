@@ -24,18 +24,18 @@
 <template>
   <main>
     <div class=heading :class='{settings: settingsOn}'>
-      <div>
+      <div class=head>
         <button class=back>←</button>
         <div class=chat_title>{{settings.chatTitle}}</div>
         <button class=options @click=toggleSettings()>•••</button>
       </div>
-      <div class=settings_panel>
+      <div class=settings_panel v-show=settingsOn>
         <div class=inputgroup>
           <label for=chat_title>Chat Title</label>
-          <input type=text v-model=chatTitle name=chat_title />
+          <input type=text v-model=settings.chatTitle name=chat_title />
         </div>
         <div class=inputgroup>
-          <label>Chat Title</label>
+          <label>Members</label>
           <button @click=addMember>+</button>
           <input v-for='(member, i) in (settings.members)' :key=i type=text v-model=settings.members[i] />
         </div>
