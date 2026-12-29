@@ -25,7 +25,7 @@
   <main>
     <div class=heading :class='{settings: settingsOn}'>
       <div class=head>
-        <button class=back>←</button>
+        <button class=back>↩</button>
         <div class=chat_title>{{settings.chatTitle}}</div>
         <button class=options @click=toggleSettings()>•••</button>
       </div>
