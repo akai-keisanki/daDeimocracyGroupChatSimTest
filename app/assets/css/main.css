@@ -120,10 +120,11 @@ main {
 }
 
 .message h5 button {
-  background-color: var(--main-bg-color);
+  background-color: #0000;
   margin: 0;
   margin-left: 5px;
   border-radius: 10px;
+  padding: 0 5px;
 }
 
 .message p {
