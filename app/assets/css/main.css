@@ -31,7 +31,7 @@ main {
   top: 0;
   display: grid;
   grid-template-areas: "heading" "messagelist" "messagebox";
-  grid-template-rows: auto 1fr 50px;
+  grid-template-rows: auto 1fr auto;
 }
 
 .heading {
@@ -59,6 +59,7 @@ main {
 }
 
 .messagebox {
+  height: 55px;
   grid-area: messagebox;
   display: flex;
   flex-direction: row;
@@ -67,7 +68,7 @@ main {
 }
 
 .messagebox input, .messagebox button, .messagebox select {
-  margin: 5px 5px;
+  margin: 10px;
   padding: 5px;
   border-radius: 50px;
   background-color: var(--box-color);
@@ -90,7 +91,7 @@ main {
   background-color: var(--box-color);
   width: fit-content;
   max-width: 70%;
-  padding: 5px 10px;
+  padding: 6px 12px;
   margin: 10px 20px;
   border-radius: 10px;
 }
@@ -118,6 +119,13 @@ main {
   opacity: 80%;
 }
 
+.message h5 button {
+  background-color: var(--main-bg-color);
+  margin: 0;
+  margin-left: 5px;
+  border-radius: 10px;
+}
+
 .message p {
   font-size: 14pt;
 }
@@ -125,14 +133,14 @@ main {
 .heading .back, .heading .chat_title, .heading .options {
   margin: 10px;
   margin-bottom: 20px;
-  padding: 5px 10px;
+  padding: 5px 15px;
   background-color: var(--box-color);
   border-radius: 20px;
   font-size: 14pt;
 }
 
 .heading .back, .heading .options {
-  font-weight: 800;
+  font-weight: 1000;
 }
 
 .heading .back {

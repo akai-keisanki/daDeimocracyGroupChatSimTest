@@ -7,7 +7,7 @@
 
   watch(model, (newSettings) => {
     if (newSettings.members.includes(''))
-      newSettings.members = newSettings.members.filter(x => x != '')
+      newSettings.members = newSettings.members.filter(x => x.trim() != '')
   }, {deep: true})
 
   const colors = reactive({

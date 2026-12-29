@@ -18,11 +18,11 @@
       <div class=head>
         <button class=back>↩</button>
         <div class=chat_title>{{settings.chatTitle}}</div>
-        <button class=options @click=toggleSettings()>•••</button>
+        <button class=options @click=toggleSettings()>···</button>
       </div>
       <settings-panel v-model=settings v-show=settingsOn></settings-panel>
     </div>
-    <messagelist :state=state></messagelist>
+    <messagelist v-model=state></messagelist>
     <messagebox v-model=state :members=settings.members></messagebox>
   </main>
 </template>
