@@ -4,7 +4,19 @@ Da Deimocracy is a fictional band. Go check them: https://dadeimocracy.bandcamp.
 
 I wanted to make memes with the band's group chat. And so I coded this by myself in a morning.
 
-If you want to use it, go on. Have fun. You can change a few lines in the code to change their names and the band's.
+This project was updated to make the simulation more customisable and adaptable to other uses.
+
+If you want to use it, go on. Follow the setup below and have fun.
+
+## Features
+
+- Minimal visual simulation of a group chat in a message app;
+- Sending messages as custom chat members;
+- Automatic POV switching;
+- Custom group chat title;
+- Custom theme colours;
+- Deleting messages;
+- Discreet ellipsis buttons for the controls;
 
 # Nuxt Minimal Starter
 
