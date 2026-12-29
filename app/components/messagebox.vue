@@ -1,5 +1,11 @@
 <script setup>
   const model = defineModel({type: Object, default: () => []})
+  const props = defineProps({
+    members: {
+      type: Array,
+      default: () => []
+    }
+  })
   const message = ref("")
   function send() {
     model.value.messageList = [...model.value.messageList, {author: model.value.author, msg: message.value}]
@@ -12,11 +18,7 @@
     <input type=text v-model=message />
     <button @click=send()>send</button>
     <select v-model=model.author>
-      <option value="Hys">Hys</option>
-      <option value="CName">CName</option>
-      <option value="Word">Word</option>
-      <option value="Round">Round</option>
-      <option value="Monad">Monad</option>
+      <option v-for='(member, i) in props.members' :key=i :value=member>{{member}}</option>
     </select>
   </div>
 </template>
